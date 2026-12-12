@@ -14,7 +14,7 @@
 
 I’m a **Software Developer at BCT Consulting**, based in Chennai. I work with **Java, Spring Boot, React, and PostgreSQL** on enterprise applications for revenue operations, financial accounting, and contractor billing.
 
-I build APIs and application features, connect frontend screens to backend services, and help resolve production issues. I’ve worked on billing and approval workflows, application performance, and database migration.
+My experience spans enterprise backend development, financial processing, and production support. I implement complex billing calculations and approval workflows, maintain data consistency across application modules, and resolve performance and data integrity issues in production.
 
 ---
 
